@@ -5,5 +5,5 @@ Add installation tips for your platform here:
 ### Using Homebrew
 
 - Install homebrew: http://brew.sh/
-- Install prerequisites: ```brew install homebrew/science/opencv portaudio cryptopp node```
+- Install prerequisites: ```brew install cmake homebrew/science/opencv portaudio cryptopp node```
 - Install module: ```npm install seifnode```
