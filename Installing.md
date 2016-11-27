@@ -14,11 +14,15 @@ Add installation tips for your platform here:
 
 - Install linuxbrew: http://linuxbrew.sh/
 
-```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install)"```
-```sudo apt-get install build-essential```
-```echo 'export PATH="/home/ubuntu/.linuxbrew/bin:$PATH"' >>~/.bash_profile```
-```echo 'export MANPATH="/home/ubuntu/.linuxbrew/share/man:$MANPATH"' >>~/.bash_profile```
-```echo 'export INFOPATH="/home/ubuntu/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile```
+>```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Linuxbrew/install/master/install)"```
+
+>```sudo apt-get install build-essential```
+
+>```echo 'export PATH="/home/ubuntu/.linuxbrew/bin:$PATH"' >>~/.bash_profile```
+
+>```echo 'export MANPATH="/home/ubuntu/.linuxbrew/share/man:$MANPATH"' >>~/.bash_profile```
+
+>```echo 'export INFOPATH="/home/ubuntu/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile```
 
 - Continue in new terminal window.
 
