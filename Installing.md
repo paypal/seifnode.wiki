@@ -24,6 +24,8 @@ Add installation tips for your platform here:
 
 ```echo 'export INFOPATH="/home/ubuntu/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile```
 
+- Continue in new terminal window.
+
 - Install prerequisites: ```brew install cmake python homebrew/science/opencv portaudio cryptopp node```
 
 - Install module: ```npm install seifnode```
