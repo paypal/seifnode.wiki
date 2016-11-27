@@ -28,7 +28,7 @@ Add installation tips for your platform here:
 
 ```sudo apt-get install python3.5-dev```
 
-- Install prerequisites: ```brew install cmake homebrew/science/opencv portaudio cryptopp node```
+- Install prerequisites: ```brew install cmake python homebrew/science/opencv portaudio cryptopp node```
 
 > This step fails to install opencv. I haven't figured out what is wrong yet...
 
