@@ -24,13 +24,7 @@ Add installation tips for your platform here:
 
 ```echo 'export INFOPATH="/home/ubuntu/.linuxbrew/share/info:$INFOPATH"' >>~/.bash_profile```
 
-- Install Python
-
-```sudo apt-get install python3.5-dev```
-
 - Install prerequisites: ```brew install cmake python homebrew/science/opencv portaudio cryptopp node```
-
-> This step fails to install opencv. I haven't figured out what is wrong yet...
 
 - Install module: ```npm install seifnode```
 
